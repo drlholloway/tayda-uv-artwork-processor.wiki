@@ -25,7 +25,7 @@ tayda-uv · 1590B
 
 ## Start here
 
-1. [Installation](Installation) — build the binary, put it on your PATH
+1. [Installation](Installation) — download a release or build from source
 2. [First steps](First-Steps) — pick an enclosure, attach artwork, convert
 3. [Preparing artwork](Preparing-Artwork) — sizes, resolution, formats, and what to do about SVGs
 4. [Enclosure sizes](Enclosure-Sizes) — every artboard for every supported enclosure
@@ -34,6 +34,10 @@ tayda-uv · 1590B
 7. [Checking the output](Checking-the-Output) — `inspect`, previewing the PDF, and Tayda's own Analyzer
 8. [Agent skill](Agent-Skill) — letting Claude Code drive the tool for you
 9. [Troubleshooting](Troubleshooting)
+
+## Downloads
+
+Ready-made builds for macOS, Linux and Windows are on the [Releases page](https://github.com/drlholloway/tayda-uv-artwork-processor/releases). Current release: **1.0.0** (2026-09-13), the first. Every release's notes are also collected in the [changelog](https://github.com/drlholloway/tayda-uv-artwork-processor/blob/main/CHANGELOG.md).
 
 ## The one thing to know
 

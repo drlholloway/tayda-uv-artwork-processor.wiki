@@ -2,7 +2,11 @@
 
 ## `command not found: tayda-uv`
 
-`go install` put it in `~/go/bin`, which is not on your PATH. See [Installation](Installation) for the one-line fix, or run `~/go/bin/tayda-uv` directly.
+The binary is not on your PATH. A downloaded release goes wherever you put it; `go install` puts it in `~/go/bin`. See [Installation](Installation) for the one-line PATH fix, or run it by its full path.
+
+## macOS says the binary cannot be opened, or "is damaged"
+
+The release is not notarized and macOS quarantines downloads. Run `xattr -d com.apple.quarantine tayda-uv` on the binary, or allow it under System Settings → Privacy & Security → **Open Anyway**. Building from source avoids this entirely.
 
 ## `command not found: go` in a script
 
